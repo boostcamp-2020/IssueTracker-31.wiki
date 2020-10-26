@@ -1,4 +1,4 @@
-### Tables
+## DB Schema
 - user: id, email, nickname, password, profileImage, githubId
 - issue: id, (fk)author, title, createdAt, updatedAt, isOpen 
 - comment: id, (fk)issueId, content, (fk)author, createdAt, updatedAt, isIssueContent
