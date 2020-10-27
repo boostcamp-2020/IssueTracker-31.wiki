@@ -5,6 +5,13 @@
 * 설계
   * [DB Schema](https://github.com/boostcamp-2020/IssueTracker-31/wiki/DB-Schema)
   * [API](https://github.com/boostcamp-2020/IssueTracker-31/wiki/API)
+    * [User API](https://github.com/boostcamp-2020/IssueTracker-31/wiki/User-API)
+    * [Issue API](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Issue-API)
+    * [Comment API](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Comment-API)
+    * [Label API](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Label-API)
+    * [Millstone API](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Millstone-API)
+
+    
 * Team Rules
   * [개발 규칙](https://github.com/boostcamp-2020/IssueTracker-31/wiki/%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99)
   * [Ground rule](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Ground-rule)
