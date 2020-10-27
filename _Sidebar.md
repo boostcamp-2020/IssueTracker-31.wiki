@@ -1,6 +1,7 @@
 * [Home](https://github.com/boostcamp-2020/IssueTracker-31/wiki/home)
 * 기획
   * [기획서 분석](https://github.com/boostcamp-2020/IssueTracker-31/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C-%EB%B6%84%EC%84%9D(Week1-Day1))
+  * [Task 단위 정리](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Task-%EB%8B%A8%EC%9C%84-%EC%A0%95%EB%A6%AC)
 * 설계
   * [DB Schema](https://github.com/boostcamp-2020/IssueTracker-31/wiki/DB-Schema)
   * [API](https://github.com/boostcamp-2020/IssueTracker-31/wiki/API)
