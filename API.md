@@ -1,1 +1,5 @@
-## API
+- **[User API](https://github.com/boostcamp-2020/IssueTracker-31/wiki/user-API)**
+- **[Issue API](https://github.com/boostcamp-2020/IssueTracker-31/wiki/issue-API)**
+- **[Comment API](https://github.com/boostcamp-2020/IssueTracker-31/wiki/comment-API)**
+- **[Label API](https://github.com/boostcamp-2020/IssueTracker-31/wiki/label-API)**
+- **[Millstone API](https://github.com/boostcamp-2020/IssueTracker-31/wiki/millstone-API)**
