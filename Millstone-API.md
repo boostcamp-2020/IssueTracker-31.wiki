@@ -1,3 +1,10 @@
+- [전체 Milestone 목록](#전체-milestone-목록)
+- [전체 Milestone detail 목록](#전체-milestone-detail-목록)
+- [요청된 milestone의 progress](#요청된-milestone의-progress)
+- [생성](#생성)
+- [삭제](#삭제)
+- [수정](#수정)
+
 ## 전체 Milestone 목록
 
 | Method | Endpoint |
