@@ -62,7 +62,7 @@
 
 - body
 
-  ```json
+  ```js
   {
       uesrId: <user_id>,
       content: <comment_content>,
@@ -120,7 +120,7 @@
 
 - body
 
-  ```json
+  ```js
   {
       userId: <user_id>,
       content: <comment_content>,
