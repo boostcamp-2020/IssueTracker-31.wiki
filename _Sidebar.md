@@ -26,3 +26,4 @@
   * [Week1](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Weekly-%ED%9A%8C%EA%B3%A0-Week1)
   * [Week2](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Weekly-%ED%9A%8C%EA%B3%A0-Week2)
   * [Week3](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Weekly-%ED%9A%8C%EA%B3%A0-Week3)
+* [Unclassified](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Unclassified)
