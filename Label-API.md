@@ -40,9 +40,9 @@
 - body
     ```json
     {
-        name: <label_name>,
-        description: <labe_description>,
-        color: <label_color>,
+        "name": "<label_name>",
+        "description": "<labe_description>",
+        "color": "<label_color>",
     }
     ```
 - responses
