@@ -1,4 +1,6 @@
-[해당-issue의-모든-comment-목록](#해당-issue의-모든-comment-목록)
+- [해당-issue의-모든-comment-목록](#해당-issue의-모든-comment-목록)
+- [comment-생성](#comment-생성)
+- [comment-수정](#comment-수정)
 
 ## 해당 Issue의 모든 Comment 목록
 | Method |Endpoint|
