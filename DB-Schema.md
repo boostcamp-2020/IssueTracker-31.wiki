@@ -1,5 +1,16 @@
 ## DB Schema
 
-[크게보기](https://user-images.githubusercontent.com/53181778/97251263-dd0a0500-184a-11eb-82f5-981bb4404a6b.png)
+user: id, email, nickname, password, profileUrl, githubId
+issue: id, (fk)userId, (fk)milestoneId title, createdAt, updatedAt, closedAt, isOpen
+comment: id, (fk)issueId, content, (fk)userId, createdAt, updatedAt, isIssueContent
+label: id, name, description, color
+milestone: id, title, dueDate, description, isOpen
+commentImageUrl: id, url, (fk)commentId
+issue_label: (fk)issueId, (fk)labelId
+issue_assignee: (fk)issueId, (fk)userId
+comment_emoticon: id, emoticon, (fk)commentId, (fk) userId
 
-![image](https://user-images.githubusercontent.com/48546343/97251395-20fd0a00-184b-11eb-9076-507ccf340158.png)
+
+[크게보기]()
+
+![image]()
