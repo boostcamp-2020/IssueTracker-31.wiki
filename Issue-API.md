@@ -13,7 +13,7 @@
 | GET    | /issues  |
 
 - parameter
-    ```json
+    ```js
     {
       isOpen: <issue_isOpen>,
       author: <issue_userId>,
@@ -84,7 +84,7 @@
 | PATCH  | /issues/open-close  |
 
 - parameter
-    ```json
+    ```js
     {
         issueId: [ ... ],
         isOpen: boolean
@@ -134,7 +134,7 @@
 | POST   | /issues  |
 
 - body
-``` json
+``` js
 {
     title: <issue_title>,
     content: <comment_content>,
@@ -242,7 +242,7 @@
 | POST | /issues/:id/assignee |
 
 - body
-    ```json 
+    ```js
         {
             add: [<user_id>, ...],
             delete: [<user_id>, ...]
@@ -328,7 +328,7 @@
 | PATCH | /issues/:id |
 
 - body
-    ```json
+    ```js
     {
         milestoneId?: <milestone_id>,
         title?: <issue_title>,
