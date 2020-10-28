@@ -185,6 +185,7 @@
     - 이슈 생성 page에서 만든 컴포넌트 재활용
     - SidebarItemComponent
         - 이슈 생성 page에서 만든 컴포넌트 재활용
+        - assignee 변경 시 기존 리스트랑 변경된 리스트 비교해서 추가된 리스트, 삭제된 리스트 추출
 - ProfileWithContentComponent (must)
     - SpeechBubbleComponent
         - CommentComponent (must)
@@ -218,7 +219,15 @@
 - 이모티콘 반응 삭제 API (could)
 - label, assignees, milestone 목록 (should)
     - 이슈 목록 페이지에서 구현된 API 사용
-- label, assignees, milestone 변경 (should)
+- milestone 변경 (should)
+- label 변경 (should)
+    - 전달받은 파라미터로 추가 query, 삭제 query 1번씩 실행
+    - 삭제 list 가 없으면 실행 x
+    - 추가 list 가 없으면 실행 x
+- assignees 변경 (should)
+    - 전달받은 파라미터로 추가 query, 삭제 query 1번씩 실행
+    - 삭제 list 가 없으면 실행 x
+    - 추가 list 가 없으면 실행 x
 
 ## 레이블 목록 화면 (레이블 생성 화면)
 
