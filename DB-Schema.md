@@ -11,6 +11,6 @@
 - comment_emoticon: id, emoticon, (fk)commentId, (fk) userId
 
 
-[크게보기]()
+[크게보기](https://user-images.githubusercontent.com/48546343/97379110-5bc47800-1907-11eb-869e-af8a16737660.png)
 
-![image]()
+![image](https://user-images.githubusercontent.com/48546343/97379110-5bc47800-1907-11eb-869e-af8a16737660.png)
