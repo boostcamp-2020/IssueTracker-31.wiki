@@ -1,3 +1,6 @@
+- [이미지 url 생성](#이미지-url-생성)
+- [이미지 url 삭제](#이미지-url-삭제)
+
 ## 이미지 url 생성
 | Method | Endpoint |
 |:------:|:--------:|
@@ -45,7 +48,7 @@ jpeg|png|jpg
 
 
 
-## 이미지 삭제
+## 이미지 url 삭제
 | Method | Endpoint |
 |:------:|:--------:|
 | DELTE  | /comment-image-urls/:id |
