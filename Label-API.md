@@ -121,9 +121,9 @@
 - body
     ```json
     {
-        name?: <label_name>,
-        description?: <label_description>,
-        color?: <label_color>,
+        "name?": "<label_name>",
+        "description?": "<label_description>",
+        "color?": "<label_color>",
     }
     ```
 - responses
