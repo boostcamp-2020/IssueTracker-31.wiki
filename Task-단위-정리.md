@@ -36,7 +36,7 @@
 
 ## 이슈 목록 화면
 
-![](https://i.imgur.com/kdBAeqf.png)
+![image](https://user-images.githubusercontent.com/48546343/97610666-88d47000-1a58-11eb-9532-65655b41af84.png)
 
 ### FE
 - HeaderComponent 구현 (must) 
@@ -63,6 +63,7 @@
         - 필터링 결과 보여줄 목록이 없다면  No Results matched 라는 텍스트를 표시한다.
     - IssueFilterComponent 구현 (must)
         - 필터 버튼 클릭 시 PopUpComponent render (should)
+        - FilterSelectorComponent 구현
     - IssueComponent 구현 (must) 
         - 클릭 시 상세 화면 페이지로 이동 (should)
         - Open/Close 경과 시간 표시 (would)
