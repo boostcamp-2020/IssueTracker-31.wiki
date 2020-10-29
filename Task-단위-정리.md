@@ -12,7 +12,7 @@
 - nickname(또는 email) / password 입력 검증 (could)
 - 자체 로그인 요청 (could)
 - 자체 회원가입 라우팅 (could)
-- oatuh 로그인 요청 (must)
+- oauth 로그인 요청 (must)
 - 토큰 존재 여부 확인 (should)
 - 인증 후 이슈 목록 페이지로 이동 (should) 
 
