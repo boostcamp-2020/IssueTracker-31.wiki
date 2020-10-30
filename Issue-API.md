@@ -37,13 +37,11 @@
               closedAt: <issue_closedAt>,
               isOpen: <issue_isOpen>,
               commentCount: <count(comment)>,
+              milestone: <milestone_title>,
               label: [{
                   name: <label_name>,
                   color: <label_name>,
               }, {...}],
-              milestone: {
-                  title: <milestone_title>,
-              }
               assignee: [{
                   id: <user_id>,
                   profileUrl: <user_profileUrl>,
