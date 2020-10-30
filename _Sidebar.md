@@ -12,8 +12,6 @@
     * [Millstone API](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Millstone-API)
     * [CommentImageUrl API](https://github.com/boostcamp-2020/IssueTracker-31/wiki/CommentImageUrl-API)
     * [Emoticon API](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Emoticon-API)
-
-
     
 * Team Rules
   * [개발 규칙](https://github.com/boostcamp-2020/IssueTracker-31/wiki/%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99)
@@ -26,4 +24,5 @@
   * [Week1](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Weekly-%ED%9A%8C%EA%B3%A0-Week1)
   * [Week2](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Weekly-%ED%9A%8C%EA%B3%A0-Week2)
   * [Week3](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Weekly-%ED%9A%8C%EA%B3%A0-Week3)
+* [Peer session](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Weekly-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
 * [Unclassified](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Unclassified)
