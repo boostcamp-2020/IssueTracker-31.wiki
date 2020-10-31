@@ -14,13 +14,12 @@
 
 - parameter
     ```js
-    {
+      //queryString
       isOpen: <issue_isOpen>,
       author: <issue_userId>,
       assignee: <user_id>,
-      label: [<label_id>, ...],
+      label: [<label_id>, ...],  // '_'으로 구분된 string
       milestone: <milestone_id>
-    }
     ```
     
 - responses
