@@ -18,7 +18,7 @@
       isOpen: <issue_isOpen>,
       author: <issue_userId>,
       assignee: <user_id>,
-      label: [<label_id>, ...],  // '_'으로 구분된 string
+      label: <label_id>_<label_id>_...,  // '_'으로 구분된 string
       milestone: <milestone_id>
     ```
     
