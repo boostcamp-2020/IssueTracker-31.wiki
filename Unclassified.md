@@ -11,26 +11,4 @@
 ### comment_emoticon
 - pk는 모든 컬럼을 조합해야 한다.
 
-# 남은 기능
-## 로그인 화면
-
-### FE
-- nickname(또는 email) / password 입력 검증 (could)
-- 자체 로그인 요청 (could)
-- 자체 회원가입 라우팅 (could)
-
-### BE
-- nickname(또는 email) / password 입력 검증 (could)
-- 자체 로그인 API (could)
-
-## 이슈 목록 화면
-
-![](https://i.imgur.com/kdBAeqf.png)
-
-### FE
-- 목록 길어지면 페이지네이션 (would)
-
-### BE
-- 목록 길어지면 페이지네이션 (would)
-
 
