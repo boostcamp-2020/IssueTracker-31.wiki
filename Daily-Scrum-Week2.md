@@ -23,7 +23,7 @@
 ### 박준호
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - github log token 받아와서 profile 정보 가져오는 api 구현 <br>|
+|어제 한 일|- github log token 받아와서 profile 정보 가져오는 api 구현 <br>|
 |오늘 한 일|- token 검증 middleware 구현 <br> |
 |하고 싶은 말|- github 로그인 시, 정보를 DB에 넣어야 하는가 <br>|
 
