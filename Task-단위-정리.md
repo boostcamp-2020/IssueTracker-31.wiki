@@ -290,7 +290,8 @@
 - MilestonListComponent (must)
     - 전체 milestone detail 목록 요청
     - MilestoneComponent (must)
-        - mileston duedate가 없으면 "No due date" 표시
+        - milestone duedate가 없으면 "No due date" 표시
+        - milestone 삭제 요청
 - UpdateMilestoneComponent (must)
     - MilestoneFormComponent (must)
         - 날짜 입력 태그는 "연도.월.일" 형식
