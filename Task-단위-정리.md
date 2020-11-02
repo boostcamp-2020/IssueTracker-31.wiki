@@ -186,6 +186,7 @@
     - 이슈 생성 page에서 만든 컴포넌트 재활용
     - SidebarItemComponent
         - 이슈 생성 page에서 만든 컴포넌트 재활용
+        - 해당 이슈에 설정된 정보 (label, assignee, milestone) 요청
         - assignee 변경 시 기존 리스트랑 변경된 리스트 비교해서 추가된 리스트, 삭제된 리스트 추출
 - ProfileWithContentComponent (must)
     - SpeechBubbleComponent
