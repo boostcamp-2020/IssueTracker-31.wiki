@@ -34,37 +34,33 @@
 |오늘 한 일|- LinkButton UI<br> - 저번 주에 열어논 이슈들<br>|
 |하고 싶은 말|- <br> - <br>|
 
-
-
-
 ## DAY2
 ### 김종원
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - <br>|
-|오늘 한 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|어제 한 일|- context API 학습<br>|
+|오늘 한 일|- context API 적용<br>|
+|하고 싶은 말|- git action을 적용시켜보자<br>|
 
 ### 김혜지
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - <br>|
-|오늘 한 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|어제 한 일|- IssueFilter, FilterSelector UI 완료<br> - FilterSelector testing 약간<br>|
+|오늘 한 일|- FE request<br> - popup 완료 <br>|
+|하고 싶은 말|- jest 오류났던 거 PR에 공유함 <br> - request에서 오류가 났어요<br>|
 
 ### 박준호
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - <br>|
-|오늘 한 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|어제 한 일|- react 학습<br>|
+|오늘 한 일|- Token 검증, 미들웨어<br>- UI 구현 <br>|
 
 ### 조준형
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - <br>|
-|오늘 한 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|어제 한 일|- react 함수형, hooks 학습<br>|
+|오늘 한 일|- issue List화면에서 담당하는 모든 컴포넌트 만들기<br>|
+
 
 ## DAY3
 ### 김종원
