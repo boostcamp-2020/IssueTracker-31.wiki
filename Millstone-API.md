@@ -19,7 +19,12 @@
           success: true,
           data: [{
             id: <milestone_id>,
-            title: <milstone_title>
+            title: <milstone_title>,
+            dueDate: <milstone_dueDate>,
+            description: <milstone_description>,
+            isOpen: <milstone_isOpen>,
+            openIssue: <count(issue)>,
+            closeIssue: <count(issue)> 
           }, {...}]
         })
         ```
@@ -38,7 +43,7 @@
         })
         ```
 
-## 전체 Milestone detail 목록
+## ~~전체 Milestone detail 목록~~ (삭제: 전체 Milestone 목록 API로 사용)
 
 | Method | Endpoint |
 |:------:|:--------:|
