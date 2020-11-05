@@ -92,33 +92,33 @@
 
 
 ## DAY4
+
 ### 김종원
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - <br>|
-|오늘 한 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|어제 한 일|- searchBar refactoring <br> - IssueList component 구현<br>|
+|오늘 할 일|- searchBar, IssueList Component 완료<br>|
+|하고 싶은 말|- Mark as Popup을 같이 얘기해봅시다.<br> - <br>|
 
 ### 김혜지
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - <br>|
-|오늘 한 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|어제 한 일|- Label Page에 Testing 적용<br> - Label Page/Tab button/New button 구현<br> - Milestone Page/Miltestone List 구현|
+|오늘 할 일|- Popup (IssueList) 구현<br> - 시간이 남으면 MilestonePage에 남은 것까지 구현<br>|
+|하고 싶은 말|- 내일 데모가 있으니까 오늘 한 것을 종합해봐야 할 것 같습니다. <br> - <br>|
 
 ### 박준호
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - <br>|
-|오늘 한 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|어제 한 일|- oauth 마무리<br>- react 공부<br>|
+|오늘 할 일|- 1주차 issue 마무리<br> - 2주차 UI 시작 <br>|
+
 
 ### 조준형
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - <br>|
-|오늘 한 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|어제 한 일|- button 컴포넌트 수정 <br> - Linkbutton 컴포넌트 <br> - 자동배포환경 설정 <br> - create issue API|
+|오늘 할 일|- button 컴포넌트 개선 <br> - create issue API <br>|
 
 ## DAY5
 ### 김종원
