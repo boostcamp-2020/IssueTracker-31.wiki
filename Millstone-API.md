@@ -23,8 +23,6 @@
             dueDate: <milstone_dueDate>,
             description: <milstone_description>,
             isOpen: <milstone_isOpen>,
-            openIssue: <count(issue)>,
-            closeIssue: <count(issue)> 
           }, {...}]
         })
         ```
@@ -43,7 +41,7 @@
         })
         ```
 
-## ~~전체 Milestone detail 목록~~ (삭제: 전체 Milestone 목록 API로 사용)
+## 전체 Milestone detail 목록
 
 | Method | Endpoint |
 |:------:|:--------:|
