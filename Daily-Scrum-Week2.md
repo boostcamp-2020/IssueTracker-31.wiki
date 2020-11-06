@@ -124,16 +124,14 @@
 ### 김종원
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - <br>|
-|오늘 한 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|어제 한 일|- 조건 만족하는 이슈만 이슈 목록에 rendering <br> - issue checkbox handling <br>|
+|오늘 할 일|- 배포 <br> - merge 및 test <br>|
 
 ### 김혜지
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - <br>|
-|오늘 한 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|어제 한 일|- popup 기능 완성 <br>- 필터링, checkbox 기능 협업|
+|오늘 할 일|- 기술 발표 준비|
 
 ### 박준호
 |Question|Answer|
@@ -145,6 +143,7 @@
 ### 조준형
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - <br>|
-|오늘 한 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|어제 한 일|- Button 컴포넌트 리팩토링 <br> - create issue API 작성 <br>|
+|오늘 할 일|- 배포 에러 수정 <br> - create issue API 수정 <br>|
+|하고 싶은 말|- 오늘 배포서버에서 수정된 내용 수정해서 머지해야할거 같습니다. <br> - <br>|
+
