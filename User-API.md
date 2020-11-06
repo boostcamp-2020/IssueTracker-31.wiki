@@ -9,7 +9,7 @@
 ## Oauth Github 로그인 
 ## 토큰 검증
 ## 자체 회원가입 (could)
-## 전체 user 목록 (전체 assignees 목록 )
+## 전체 user 목록 (전체 assignees 목록 ) ⭕️
 
 | Method | Endpoint |
 |:------:|:--------:|
