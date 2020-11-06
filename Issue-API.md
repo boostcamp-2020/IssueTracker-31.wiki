@@ -6,7 +6,7 @@
 - [이슈의 Label 목록 수정](#이슈의-label-목록-수정)
 - [이슈 수정 Title Milestone](#이슈-수정-title-milestone)
 
-## Filter된 issue 목록
+## Filter된 issue 목록 ⭕️
 
 | Method | Endpoint |
 |:------:|:--------:|
@@ -125,7 +125,7 @@
         })
         ```
 
-## 이슈 생성
+## 이슈 생성 ⭕️
 | Method | Endpoint |
 |:------:|:--------:|
 | POST   | /issues  |
