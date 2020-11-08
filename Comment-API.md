@@ -113,7 +113,7 @@
     ```
 
 
-## Comment 수정
+## Comment 수정 ⭕️
 | Method |Endpoint|
 |  :-:   |  :-:   |
 | PATCH    | /comments/:id |
