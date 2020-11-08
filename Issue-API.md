@@ -139,7 +139,6 @@
     assignee?: [<user_id>, ...],
     label?: [<label_id>, ...],
     milestoneId?: <milestone_id>,
-    imageUrlId?: [<commentImageUrl_id>, ...]
 }
 ```
 - responses
