@@ -119,7 +119,7 @@
           message: "서버 내부 오류",
         })
         ```
-## 수정 
+## 수정 ⭕
 | Method | Endpoint |
 |:------:|:--------:|
 | PATCH | /labels/:id |
