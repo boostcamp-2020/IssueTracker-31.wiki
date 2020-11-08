@@ -66,7 +66,6 @@
   {
       uesrId: <user_id>,
       content: <comment_content>,
-      imageId : [<commentImageUrl_id>, ...],
   }
   ```
 
@@ -124,7 +123,6 @@
   {
       userId: <user_id>,
       content: <comment_content>,
-      imageId? : [<commentImageUrl_id>, ...],
   }
   ```
 
