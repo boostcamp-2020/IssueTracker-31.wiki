@@ -151,10 +151,7 @@
     - 데이터가 변경되지 않았을 때
 
     ```js
-    res.status(304).json({
-      success: false,
-      message: "변경된 데이터가 없습니다.",
-    })
+    res.status(304)
     ```
 
   - DB 에러
