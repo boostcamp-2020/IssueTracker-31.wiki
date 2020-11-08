@@ -4,7 +4,7 @@
 - [수정](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Label-API#%EC%88%98%EC%A0%95)
 
 
-## 전체 Label 목록 
+## 전체 Label 목록 ⭕
 | Method | Endpoint |
 |:------:|:--------:|
 | GET | /labels  |
