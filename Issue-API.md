@@ -183,7 +183,6 @@
           data: {
               issueId: <issue_id>,
               title: <issue_title>,
-              content: <comment_content>,
               isOpen: <issue_isOpen>,
               author: <user_nickname>,
               profileUrl: <user_profileUrl>,
