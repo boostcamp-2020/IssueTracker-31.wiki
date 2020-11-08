@@ -10,7 +10,6 @@
     * [Comment API](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Comment-API)
     * [Label API](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Label-API)
     * [Millstone API](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Millstone-API)
-    * [CommentImageUrl API](https://github.com/boostcamp-2020/IssueTracker-31/wiki/CommentImageUrl-API)
     * [Emoticon API](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Emoticon-API)
     
 * Team Rules
