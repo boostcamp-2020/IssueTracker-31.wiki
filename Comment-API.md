@@ -122,7 +122,6 @@
 
   ```js
   {
-      userId: <user_id>,
       content: <comment_content>,
   }
   ```
