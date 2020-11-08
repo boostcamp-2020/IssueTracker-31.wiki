@@ -3,7 +3,7 @@
 - [Comment 수정](#comment-수정-%EF%B8%8F)
 - [이미지 url 생성](#이미지-url-생성)
 
-## 해당 Issue의 모든 Comment 목록
+## 해당 Issue의 모든 Comment 목록 ⭕️
 | Method |Endpoint|
 |  :-:   |  :-:   |
 | GET    | /issues/:id/comments |
