@@ -39,7 +39,7 @@
         ```
 
 
-## 생성 
+## 생성 ⭕
 | Method | Endpoint |
 |:------:|:--------:|
 | POST | /labels  |
@@ -84,7 +84,7 @@
           message: "서버 내부 오류",
         })
         ```
-## 삭제 
+## 삭제 ⭕
 | Method | Endpoint |
 |:------:|:--------:|
 | DELETE | /labels/:id  |
