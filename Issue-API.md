@@ -2,9 +2,9 @@
 - [여러개의 Issue 상태(Open/Close) 변경 업데이트](#여러-개의-issue-상태openclose-업데이트)  ⭕️
 - [이슈 생성](#이슈-생성) ⭕️
 - [이슈 하나 상세정보 가져오기 Label-Assignee-Milestone까지 전부](#이슈-하나-상세정보-가져오기-label-assignee-milestone까지-전부) ⭕️
-- [이슈의 Assignees 수정](#이슈의-assignees-수정) 
-- [이슈의 Label 목록 수정](#이슈의-label-목록-수정)
-- [이슈 수정 Title Milestone](#이슈-수정-title-milestone)
+- [이슈의 Assignees 수정](#이슈의-assignees-수정) ⭕️
+- [이슈의 Label 목록 수정](#이슈의-label-목록-수정) ⭕️
+- [이슈 수정 Title Milestone](#이슈-수정-title-milestone) ⭕️
 
 ## Filter된 issue 목록
 
