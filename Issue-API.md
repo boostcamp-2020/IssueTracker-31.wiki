@@ -202,6 +202,7 @@
               assignee: [{
                   id: <user_id>,
                   profileUrl: <user_profileUrl>,
+                  nickname: <uesr_nickname>,
               }, {...}]
               
           }
