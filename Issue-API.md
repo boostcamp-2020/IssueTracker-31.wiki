@@ -73,7 +73,7 @@
           message: "서버 내부 오류",
         })
         ```
-## 여러 개의 issue 상태(open/close) 업데이트
+## 여러 개의 issue 상태(open/close) 업데이트 ⭕️
 
 
 | Method | Endpoint |
