@@ -1,10 +1,10 @@
-- [전체 Label 목록 ](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Label-API#%EC%A0%84%EC%B2%B4-label-%EB%AA%A9%EB%A1%9D)
-- [생성](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Label-API#%EC%83%9D%EC%84%B1)
-- [삭제](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Label-API#%EC%82%AD%EC%A0%9C)
-- [수정](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Label-API#%EC%88%98%EC%A0%95)
+- [전체 Label 목록](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Label-API#%EC%A0%84%EC%B2%B4-label-%EB%AA%A9%EB%A1%9D)  ⭕ 
+- [생성](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Label-API#%EC%83%9D%EC%84%B1)  ⭕ 
+- [삭제](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Label-API#%EC%82%AD%EC%A0%9C)  ⭕ 
+- [수정](https://github.com/boostcamp-2020/IssueTracker-31/wiki/Label-API#%EC%88%98%EC%A0%95)  ⭕ 
 
 
-## 전체 Label 목록 ⭕
+## 전체 Label 목록 
 | Method | Endpoint |
 |:------:|:--------:|
 | GET | /labels  |
@@ -39,7 +39,7 @@
         ```
 
 
-## 생성 ⭕
+## 생성 
 | Method | Endpoint |
 |:------:|:--------:|
 | POST | /labels  |
