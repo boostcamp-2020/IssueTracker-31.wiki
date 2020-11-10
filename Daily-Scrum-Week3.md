@@ -35,30 +35,28 @@
 ### 김종원
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - <br>|
-|오늘 한 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|어제 한 일|- Label form Component <br> - Button Component Override Style 추가<br>- useReducer 사용<br>- util 추가|
+|오늘 할 일|- 리펙토링/오류 해결<br> - 남은 이슈 해결<br>|
+|하고 싶은 말|- PR 크기가 커서 죄송합니다<br> - <br>|
 
 ### 김혜지
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - <br>|
-|오늘 한 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|어제 한 일|- Image 업로드 기능<br> - 이슈 생성 페이지 헤더 추가<br>|
+|오늘 할 일|- 라우팅 에러 해결<br>- 회의 후 해야되는 것들|
+|하고 싶은 말|- 종원오빠가 공부한 useReducer를 강의해줬으면 좋겠어요!<br>|
 
 ### 박준호
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - <br>|
-|오늘 한 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|어제 한 일|- WritingArea counting<br>|
+|오늘 할 일|- ProfileWithContent UI<br>- SpeechBubble UI<br>|
 
 ### 조준형
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - <br>|
-|오늘 한 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|어제 한 일|- issue label, milestone, assignee API<br> - get issue 에러 처리<br> - sidebar 기본 구조 작성|
+|오늘 할 일|- sidebar 완성<br> - milestone request <br>|
 
 ## DAY3
 ### 김종원
