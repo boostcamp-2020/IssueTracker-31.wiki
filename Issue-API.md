@@ -145,7 +145,8 @@
     - 성공
         ```js
         res.status(201).json({
-          success: true
+          success: true,
+          issueId
         })
         ```
     - 잘못된 요청
