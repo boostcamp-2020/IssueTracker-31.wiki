@@ -62,30 +62,29 @@
 ### 김종원
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - <br>|
-|오늘 한 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|어제 한 일|- redirect error 해결|
+|오늘 한 일|- 남은 이슈 나눠서 하기|
+|하고 싶은 말|- 화이팅<br>|
 
 ### 김혜지
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - <br>|
-|오늘 한 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|어제 한 일|- redirect error 해결<br> - 마일스톤 페이지 리펙토링<br>|
+|오늘 한 일|- 남은 이슈 나눠서 하기<br> - Issue List Page 리펙토링<br>|
 
 ### 박준호
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - <br>|
-|오늘 한 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|어제 한 일|- WritingArea, ProfileWithContent 기본 구조<br>|
+|오늘 한 일|- WritingArea, ProfileWithContent 마무리<br>|
 
 ### 조준형
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - <br>|
-|오늘 한 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|어제 한 일|- sidebar 기본 구조 <br>|
+|오늘 한 일|- 남은 이슈 처리<br>|
+|하고 싶은 말|- 오늘 조금 늦을수도 있다.<br>|
+
 
 ## DAY4
 ### 김종원
