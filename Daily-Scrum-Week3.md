@@ -90,30 +90,27 @@
 ### 김종원
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - <br>|
-|오늘 한 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|어제 한 일|- Redirect 오류 해결2 <br> - 쿠키 파서 도입<br>- create 버튼 활성화<br>| - backend static file routing <br>|
+|오늘 할 일|- Redirect 오류 해결3 <br> - code refactoring <br>|
 
 ### 김혜지
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - <br>|
-|오늘 한 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|어제 한 일|- Label Page 완성<br> - Milestone UI 추가 <br>- IssueList Page Style|
+|오늘 할 일|- Refatoring <br>|
 
 ### 박준호
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - <br>|
-|오늘 한 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|어제 한 일|- 쿠키 파서 도입<br> 코멘트 생성 api<br>|
+|오늘 한 일|- profileContent UI 마무리<br>WritingArea UI 마무리<br>|
 
 ### 조준형
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - <br>|
-|오늘 한 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|어제 한 일|- sidebar 기능 완성, 스타일 변경 <br> - milestone update 요청, sidebar에 필요한 요청  <br>|
+|오늘 한 일|- detail페이지에 sidebar 붙여서 테스트해보기 <br> - 리팩토링 <br>|
+ 
 
 ## DAY5
 ### 김종원
