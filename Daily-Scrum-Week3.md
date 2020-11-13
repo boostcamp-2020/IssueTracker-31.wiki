@@ -113,30 +113,28 @@
  
 
 ## DAY5
+
 ### 김종원
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - <br>|
-|오늘 한 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|어제 한 일|- Issue Detail 페이지 구현 완료<br> - IssueList 페이지 open/close 카운트<br>|
+|하고 싶은 말|- 고생했어요😭<br>|
 
 ### 김혜지
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - <br>|
-|오늘 한 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|어제 한 일|- IssueDetail 페이지 구현 <br> - Milestone 생성/수정 페이지 완료 <br>- Label Page 리펙토링|
+|하고 싶은 말|- 고생하셨습니다 !!!!!!|
 
 ### 박준호
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - <br>|
-|오늘 한 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|어제 한 일|Issue Detail 페이지 구현 완료<br>CSS 크기 및 위치 조정<br>|
+|하고 싶은 말|고생 정말 많으셨습니다<br>|
 
 ### 조준형
 |Question|Answer|
 |:------:|------|
-|어제 한 일|- <br> - <br>|
-|오늘 한 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|어제 한 일|- Sidebar 기능 완성 <br> - Milestone 생성/수정 페이지 <br>|
+|하고 싶은 말|- 수고많으셨습니다~!! <br>|
+
